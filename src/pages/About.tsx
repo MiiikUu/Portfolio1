@@ -22,21 +22,42 @@ export default function About() {
             {/* whoami */}
             <div>
               <CodeDivider label="whoami" />
-              <div className="space-y-4 mt-6 text-base leading-relaxed">
-                <p className="text-foreground">
-                  I'm <span className="text-primary">Gian Paul Aspacio</span>, a 3rd-year BS Information Technology student at
-                  <span className="text-primary">Philippine Christian University Dasmariñas</span> (expected graduation 2028).
-                </p>
-                <p className="text-muted-foreground">
-                  I'm on a backend engineering trajectory — drawn to the problems that live
-                  beneath the interface: data modeling, API design, infrastructure, and the
-                  architecture that makes systems reliable at scale.
-                </p>
-                <p className="text-muted-foreground">
-                  My approach: understand the constraints first, then build the simplest
-                  thing that solves the problem and can evolve. I measure success by whether
-                  the system stays running and stays maintainable, not by how clever the code looks.
-                </p>
+              <div className="flex flex-col md:flex-row gap-8 items-start mt-6">
+                <div className="flex-1 space-y-4 text-base leading-relaxed">
+                  <p className="text-foreground">
+                    I'm <span className="text-primary">Gian Paul Aspacio</span>, a 3rd-year BS Information Technology student at
+                    <span className="text-primary">Philippine Christian University Dasmariñas</span> (expected graduation 2028).
+                  </p>
+                  <p className="text-muted-foreground">
+                    I'm on a backend engineering trajectory — drawn to the problems that live
+                    beneath the interface: data modeling, API design, infrastructure, and the
+                    architecture that makes systems reliable at scale.
+                  </p>
+                  <p className="text-muted-foreground">
+                    My approach: understand the constraints first, then build the simplest
+                    thing that solves the problem and can evolve. I measure success by whether
+                    the system stays running and stays maintainable, not by how clever the code looks.
+                  </p>
+                </div>
+                <div className="w-full md:w-64 flex-shrink-0 order-first md:order-last">
+                  <div className="terminal-window overflow-hidden border-primary/20 shadow-2xl">
+                    <div className="terminal-titlebar py-1.5 px-3 flex justify-between items-center bg-secondary/30">
+                      <div className="flex gap-1.5">
+                        <span className="w-2 h-2 rounded-full bg-border" />
+                        <span className="w-2 h-2 rounded-full bg-border" />
+                        <span className="w-2 h-2 rounded-full bg-border" />
+                      </div>
+                      <span className="font-mono text-[10px] text-muted-foreground uppercase tracking-widest">visual_id.jpg</span>
+                    </div>
+                    <div className="bg-background/50 p-1">
+                      <img
+                        src="/profile.jpg"
+                        alt="Gian Paul Aspacio"
+                        className="w-full grayscale contrast-[1.1] brightness-90 sepia-[0.1] hover:grayscale-0 transition-all duration-700 ease-in-out rounded-sm"
+                      />
+                    </div>
+                  </div>
+                </div>
               </div>
             </div>
 
