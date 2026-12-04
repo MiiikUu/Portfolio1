@@ -5,11 +5,38 @@ import { Terminal } from "@/components/Terminal";
 export default function Home() {
   return (
     <Layout>
-      {/* Hero Section — Interactive Terminal */}
+      {/* Hero Section — Interactive Terminal & Profile */}
       <section className="relative min-h-[80vh] flex items-center justify-center">
-        <div className="container py-20">
-          <div className="max-w-2xl">
-            <Terminal />
+        <div className="container py-16">
+          <div className="max-w-5xl mx-auto flex flex-col lg:flex-row items-center justify-center gap-8 lg:gap-12">
+            {/* Profile Avatar Card */}
+            <div className="w-full max-w-xs flex-shrink-0">
+              <div className="terminal-window overflow-hidden border-primary/20 shadow-2xl">
+                <div className="terminal-titlebar py-1.5 px-3 flex justify-between items-center bg-secondary/30">
+                  <div className="flex gap-1.5">
+                    <span className="w-2 h-2 rounded-full bg-border" />
+                    <span className="w-2 h-2 rounded-full bg-border" />
+                    <span className="w-2 h-2 rounded-full bg-border" />
+                  </div>
+                  <span className="font-mono text-[10px] text-muted-foreground uppercase tracking-widest">id_card.jpg</span>
+                </div>
+                <div className="bg-background/50 p-1">
+                  <img
+                    src="/avatar.jpg"
+                    alt="Gian Paul Aspacio"
+                    className="w-full grayscale contrast-[1.1] brightness-90 sepia-[0.1] hover:grayscale-0 transition-all duration-700 ease-in-out rounded-sm"
+                  />
+                </div>
+                <div className="p-3 bg-secondary/20 border-t border-border font-mono text-xs text-muted-foreground text-center">
+                  <span className="text-primary">$</span> status: online &amp; building
+                </div>
+              </div>
+            </div>
+
+            {/* Interactive Terminal */}
+            <div className="w-full flex-1 max-w-2xl">
+              <Terminal />
+            </div>
           </div>
         </div>
       </section>
