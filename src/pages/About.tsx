@@ -5,8 +5,8 @@ import { TechTag } from "@/components/ui/TechTag";
 export default function About() {
   return (
     <Layout>
-      <section className="py-20">
-        <div className="container">
+      <section className="py-20 w-full">
+        <div className="container max-w-5xl">
           {/* Page Header */}
           <div className="max-w-3xl mb-12">
             <div className="font-mono text-sm text-primary mb-4 flex items-center gap-3">
@@ -18,7 +18,7 @@ export default function About() {
             <h1 className="text-3xl md:text-4xl font-bold text-foreground mb-4">About</h1>
           </div>
 
-          <div className="space-y-12 max-w-3xl">
+          <div className="space-y-12 w-full">
             {/* whoami */}
             <div>
               <CodeDivider label="whoami" />
@@ -81,7 +81,7 @@ export default function About() {
                 <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 p-4 bg-card border border-border rounded-lg">
                   <div>
                     <div className="font-medium text-foreground">DICT Startup Challenge 2026</div>
-                    <div className="text-muted-foreground text-sm">Regional Finalist — Ecogai</div>
+                    <div className="text-muted-foreground text-sm">Regional Finalist — Alisto</div>
                   </div>
                   <span className="font-mono text-xs px-2 py-1 bg-primary/10 text-primary rounded">2026</span>
                 </div>

@@ -9,7 +9,7 @@ export default function Contact() {
       <section className="py-20">
         <div className="container">
           {/* Page Header */}
-          <div className="max-w-2xl mb-12">
+          <div className="mb-12">
             <div className="font-mono text-sm text-primary mb-4 flex items-center gap-3">
               <span>GET</span>
               <span>/contact</span>
@@ -17,13 +17,13 @@ export default function Contact() {
               <span className="text-ok ml-auto">200 OK</span>
             </div>
             <h1 className="text-3xl md:text-4xl font-bold text-foreground mb-4">Contact</h1>
-            <p className="text-muted-foreground leading-relaxed">
+            <p className="text-muted-foreground leading-relaxed max-w-2xl">
               Open to internships and junior backend/software engineering roles.
               The fastest way to reach me is email; my code lives on GitHub.
             </p>
           </div>
 
-          <div className="space-y-8 max-w-2xl">
+          <div className="space-y-8">
             {/* Email */}
             <a
               href="mailto:aspaciopaul438@gmail.com"

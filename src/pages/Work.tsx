@@ -9,7 +9,7 @@ const projects = [
     slug: "reserba",
     name: "Reserba",
     description: "Barangay hall reservation system: residents book facilities and equipment online; staff manage the queue, walk-ins, handovers, returns and cash collection; admins handle accounts, reports, audit and backups.",
-    stack: ["Laravel", "React", "PostgreSQL"],
+    stack: ["Laravel", "React", "MySQL"],
     repo: "https://github.com/MiiikUu/Reservation-Management-System",
   },
   {
@@ -43,6 +43,7 @@ const stackRegistry = [
   {
     layer: "Data",
     items: [
+      { name: "MySQL", confidence: "High" },
       { name: "PostgreSQL", confidence: "High" },
       { name: "MongoDB", confidence: "Medium" },
     ],

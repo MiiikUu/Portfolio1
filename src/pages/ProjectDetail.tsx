@@ -23,7 +23,7 @@ const projectsData: Record<string, ProjectData> = {
     description: "Barangay hall reservation system for Sampaloc II, Dasmariñas City.",
     fullDescription:
       "A complete reservation and management system for a barangay hall. Residents can book facilities and borrow equipment online. Staff manage the queue, walk-in bookings, equipment handovers, returns, and cash collection. Administrators handle accounts, reports, audit trails, and backups. Built as a Laravel REST API serving a React frontend with PostgreSQL.",
-    stack: ["Laravel", "React", "PostgreSQL"],
+    stack: ["Laravel", "React", "MySQL"],
     repo: "https://github.com/MiiikUu/Reservation-Management-System",
     challenges: [
       "Designing a fair queue system that handles both online reservations and walk-ins",
@@ -94,7 +94,7 @@ const projectsData: Record<string, ProjectData> = {
         {/* Database */}
         <rect x="260" y="270" width="200" height="80" rx="8" fill="#0E1114" stroke="#5CC8FF" strokeWidth="1.5" strokeDasharray="5,5" />
         <ellipse cx="360" cy="270" rx="100" ry="12" fill="#151A1F" stroke="#5CC8FF" strokeWidth="1.5" strokeDasharray="5,5" />
-        <text x="360" y="295" textAnchor="middle" fill="#5CC8FF" fontFamily="JetBrains Mono" fontSize="13" fontWeight="600">PostgreSQL</text>
+        <text x="360" y="295" textAnchor="middle" fill="#5CC8FF" fontFamily="JetBrains Mono" fontSize="13" fontWeight="600">MySQL</text>
         <text x="360" y="315" textAnchor="middle" fill="#9AA3AB" fontFamily="JetBrains Mono" fontSize="11">Bookings, Users, Inventory,</text>
         <text x="360" y="330" textAnchor="middle" fill="#9AA3AB" fontFamily="JetBrains Mono" fontSize="11">Audit Logs, Cash Records</text>
 
